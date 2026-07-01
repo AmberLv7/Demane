@@ -9,6 +9,7 @@ public class Demane {
         System.out.println("Who are you?");
         String name = scanner.nextLine();
         System.out.println("Hello, "+name+"!");
+        
         System.out.println("Tossing a coin...");
         
         Random random = new Random();
