@@ -29,7 +29,7 @@ public class Demane {
         }
         
         System.out.println("Heads: " + heads + ", Tails: " + tails);
-        if(Heads>Tails){
+        if(heads>tails){
             System.out.println(name+" won!");
         }else{
             System.out.println(name+" lost...");
